@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <form method="post" action="transportasi.php">
+            <div class="info">
+                <label> Nama Penumpang </label>
+                <input type="text" placeholder="Nama Penumpang" name="nama" id="nama" required>
+            </div>
+            <div class="info">
+            <label> Jenis Transportasi </label>
+            <select name="jenis" id="jenis" placeholder="Jenis Kendaraan" required>
+                        <option value="kereta">Kereta</option>
+                        <option value="pesawat">Pesawat</option>
+                        <option value="kapal">Kapal</option>
+                        <option value="bus">Bus</option>
+                    </select>
+            </div>
+            <div class="info">
+                <label>Jumlah Tiket</label>
+                    <input type="number" placeholder="Masukkan Jumlah Tiket" name="jumlah" id="jumlah" required>
+            </div>
+            <div class="info">
+            <div class="button">
+                <input type="submit" value="Kirim" name="kirim">
+                <input type="reset" value="Reset">
+            </div>
+    </form>
+    </div>
+</body>
+</html>

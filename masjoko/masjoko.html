@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <form method="post" action="masjoko.php">
+            <div class="info">
+                <label> Nama Pelanggan </label>
+                <input type="text" placeholder="Masukkan Nama" name="nama" id="nama" required>
+            </div>
+            <div class="info">
+            <label> Jenis </label>
+            <select name="jenis" id="jenis" placeholder="Pilih Menu" required>
+                        <option value="nasgor">Nasi Goreng</option>
+                        <option value="mieayam">Mie Ayam</option>
+                        <option value="soto">Soto</option>
+                        <option value="bakso">Bakso</option>
+                    </select>
+            </div>
+            <div class="info">
+                <label> Jumlah Porsi </label>
+                    <input type="number" placeholder="Jumlah Porsi" name="jumlah" id="jumlah" required>
+            </div>
+            <div class="info">
+            <div class="button">
+                <input type="submit" value="Kirim" name="kirim">
+                <input type="reset" value="Reset">
+            </div>
+    </form>
+    </div>
+</body>
+</html>

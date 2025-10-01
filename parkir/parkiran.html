@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <form method="post" action="parkiran.php">
+            <div class="info">
+                <label> Plat Nomor Kendaraan </label>
+                <input type="text" placeholder="Plat Nomor" name="plat" id="plat" required>
+            </div>
+            <div class="info">
+            <label> Jenis Kendaraan </label>
+            <select name="jenis" id="jenis" placeholder="Jenis Kendaraan" required>
+                        <option value="motor">Motor</option>
+                        <option value="mobil">Mobil</option>
+                        <option value="bus">Bus</option>
+                    </select>
+            </div>
+            <div class="info">
+                <label> Lama Parkir </label>
+                    <input type="number" placeholder="Masukkan Waktu Parkir" name="waktu" id="waktu" required>
+            </div>
+            <div class="info">
+            <div class="button">
+                <input type="submit" value="Kirim" name="kirim">
+                <input type="reset" value="Reset">
+            </div>
+    </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <form method="post" action="olahraga.php">
+            <div class="info">
+                <label> Nama Penyewa </label>
+                <input type="text" placeholder="Nama Penyewa" name="nama" id="nama" required>
+            </div>
+            <div class="info">
+            <label> Jenis Lapangan </label>
+            <select name="jenis" id="jenis" placeholder="Jenis Lapangan" required>
+                        <option value="futsal">Futsal</option>
+                        <option value="basket">Basket</option>
+                        <option value="badminton">Badminton</option>
+                    </select>
+            </div>
+            <div class="info">
+                <label>Lama Sewa</label>
+                    <input type="number" placeholder="Berapa Lama Sewa" name="waktu" id="waktu" required>
+            </div>
+            <div class="info">
+            <div class="button">
+                <input type="submit" value="Kirim" name="kirim">
+                <input type="reset" value="Reset">
+            </div>
+    </form>
+    </div>
+</body>
+</html>

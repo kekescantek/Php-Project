@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <form method="post" action="bioskop.php">
+            <div class="info">
+                <label> Nama Penonton </label>
+                <input type="text" placeholder="Masukkan Nama" name="nama" id="nama" required>
+            </div>
+            <div class="info">
+            <label> Jenis </label>
+            <select name="jenis" id="jenis" default="Pilih Jenis" required>
+                        <option value="2d">2D</option>
+                        <option value="3d">3D</option>
+                        <option value="imax">IMAX</option>
+                    </select>
+            </div>
+            <div class="info">
+                <label> Jumlah Tiket </label>
+                    <input type="number" placeholder="Jumlah Tiket" name="jumlah" id="jumlah" required>
+            </div>
+            <div class="info">
+            <label> Hari Menonton </label>
+            <select name="hari" id="hari" default="Pilih Hari Menonton" required>
+                        <option value="senin">Senin</option>
+                        <option value="selasa">Selasa</option>
+                        <option value="rabu">Rabu</option>
+                        <option value="kamis">Kamis</option>
+                        <option value="jumat">Jumat</option>
+                        <option value="sabtu">Sabtu</option>
+                        <option value="minggu">Minggu</option>
+                    </select>
+            </div>
+            
+
+            <div class="button">
+                <input type="submit" value="Kirim" name="kirim">
+                <input type="reset" value="Reset">
+            </div>
+    </form>
+    </div>
+</body>
+</html>
